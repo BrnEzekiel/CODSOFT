@@ -1,4 +1,3 @@
-
 # Task 2: Movie Rating Prediction
 
 This project predicts IMDb movie ratings using historical film metadata (year, duration, votes, genre, director, and lead actors). Built as part of the **CodSoft Data Science Virtual Internship** (January 2027).
